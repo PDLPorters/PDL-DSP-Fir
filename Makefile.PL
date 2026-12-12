@@ -26,11 +26,11 @@ WriteMakefile(
     META_MERGE => {
       "meta-spec" => { version => 2 },
       resources => {
-        bugtracker  => {web=>'https://github.com/jlapeyre/PDL-DSP-Fir/issues'},
+        bugtracker  => {web=>'https://github.com/PDLPorters/PDL-DSP-Fir/issues'},
         repository  => {
-           url => 'git://github.com/jlapeyre/PDL-DSP-Fir.git',
+           url => 'git://github.com/PDLPorters/PDL-DSP-Fir.git',
            type => 'git',
-           web => 'https://github.com/jlapeyre/PDL-DSP-Fir',
+           web => 'https://github.com/PDLPorters/PDL-DSP-Fir',
         },
         x_IRC => 'irc://irc.perl.org/#pdl',
       },
