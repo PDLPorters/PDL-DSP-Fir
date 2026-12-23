@@ -21,8 +21,6 @@ use PDL::DSP::Fir;
 our @ISA = qw(Exporter);
 our @EXPORT_OK = qw( filter testdata );
 
-$PDL::onlinedoc->scan(__FILE__) if $PDL::onlinedoc;
-
 =head1 NAME
 
 PDL::DSP::Simple - Simple interface to windowed sinc filters.

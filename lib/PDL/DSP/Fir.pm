@@ -18,8 +18,6 @@ use PDL::DSP::Windows;
 our @ISA = qw(Exporter);
 our @EXPORT_OK = qw( firwin ir_sinc ir_hisinc spectral_inverse spectral_reverse );
 
-$PDL::onlinedoc->scan(__FILE__) if $PDL::onlinedoc;
-
 =head1 NAME
 
 PDL::DSP::Fir - Finite impulse response filter kernels.
